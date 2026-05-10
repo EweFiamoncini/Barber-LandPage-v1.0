@@ -217,21 +217,25 @@ nav {
 }
 
 /* Redes Sociais */
-.social-links {
+.social-links h3 {
+  color: var(--primary);
+}
+
+.icons-social {
   display: flex;
   gap: 3rem;
   justify-content: center;
   margin-top: 3rem;
 }
 
-.social-links a {
+.icons-social a {
   color: var(--text-light);
   font-size: 3rem;
   transition: var(--transition);
   display: inline-block;
 }
 
-.social-links a:hover {
+.icons-social a:hover {
   color: var(--primary);
   transform: translateY(-5px);
 }
