@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nome da Barbearia</title>
+    <link rel="stylesheet" href="style/main.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icone -->
+    <link
+      rel="shortcut icon"
+      href="assets/img/favicon.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <header id="header">
+      <!-- Navbar -->
+      <nav class="container">
+        <a href="#home" class="logo">Barberia<span> Nome da Barbearia</span></a>
+
+        <!-- Menu Hamburguer -->
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#profissionais">Profissionais</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="container hero-content reveal">
+          <h1>Transforme seu visual com quem entende do assunto.</h1>
+          <p>Cortes modernos e barboterapia para o homem contemporâneo.</p>
+          <button id="agendar-btn">Agendar Horário</button>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.tiktok.com/pt-BR/" target="_blank" aria-label="TikTok"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Serviços -->
+      <section id="servicos" class="container">
+        <span class="line"></span>
+        <h2 class="section-title reveal">Nossos Serviços</h2>
+        <p class="reveal">
+          Oferecemos uma gama completa de serviços para cuidar da sua aparência
+          com a qualidade que você merece.
+        </p>
+        <div class="services-grid">
+          <div class="card reveal">
+            <i class="fas fa-cut"></i>
+            <h3>Corte Social</h3>
+            <p>O clássico que nunca sai de moda.</p>
+            <span class="price">A partir de R$ 40,00</span>
+            <button class="btn-agendar-card" data-servico="Corte Social">
+              Agendar
+            </button>
+          </div>
+          <div class="card reveal">
+            <i class="fas fa-scissors"></i>
+            <h3>Degradê Moderno</h3>
+            <p>As melhores técnicas de fade do mercado.</p>
+            <span class="price">A partir de R$ 50,00</span>
+            <button class="btn-agendar-card" data-servico="Degradê Moderno">
+              Agendar
+            </button>
+          </div>
+          <div class="card reveal">
+            <i class="fas fa-soap"></i>
+            <h3>Barba & Bigode</h3>
+            <p>Toalha quente e finalização com óleo.</p>
+            <span class="price">A partir de R$ 35,00</span>
+            <button class="btn-agendar-card" data-servico="Barba & Bigode">
+              Agendar
+            </button>
+          </div>
+          <div class="card reveal">
+            <i class="fas fa-star"></i>
+            <h3>Combo Completo</h3>
+            <p>Cabelo + barba + sobrancelha.</p>
+            <span class="price">A partir de R$ 80,00</span>
+            <button class="btn-agendar-card" data-servico="Combo Completo">
+              Agendar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galeria -->
+      <section id="galeria" class="container">
+        <span class="line"></span>
+        <h2 class="section-title reveal">Galeria</h2>
+        <p class="reveal">
+          Veja nosso trabalho e o ambiente da nossa barbearia.
+        </p>
+        <div class="gallery-grid">
+          <img
+            src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Equipamentos Profissionais"
+            class="reveal"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Corte Degradê"
+            class="reveal"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1610475680335-dafab5475150?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"
+            class="reveal"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1708536395181-f33a13ef62f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=600"
+            alt="Barba e Estilo"
+            class="reveal"
+          />
+        </div>
+      </section>
+
+      <!-- Sobre -->
+      <section id="sobre" class="container reveal">
+        <span class="line"></span>
+        <h2 class="section-title">Sobre Nós</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Fundada em 2014, a
+              <strong>Barberia Nome da Barbearia</strong> nasceu do desejo de
+              unir a tradição das antigas barbearias com a sofisticação do homem
+              moderno. O que começou como um pequeno espaço de bairro, hoje é
+              referência em estilo, cuidado e bem-estar na região.
+            </p>
+            <p>
+              Nossa jornada é marcada pela busca constante pela perfeição em
+              cada corte e no atendimento personalizado. Acreditamos que a barba
+              e o cabelo são a moldura do rosto e devem refletir a personalidade
+              única de cada cliente que confia em nosso trabalho.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card reveal">
+              <i class="fas fa-users"></i>
+              <span class="stat-number">15.000+</span>
+              <span class="stat-label">Clientes Atendidos</span>
+            </div>
+            <div class="stat-card reveal">
+              <i class="fas fa-star"></i>
+              <span class="stat-number">99%</span>
+              <span class="stat-label">Avaliações Positivas</span>
+            </div>
+            <div class="stat-card reveal">
+              <i class="fas fa-history"></i>
+              <span class="stat-number">10</span>
+              <span class="stat-label">Anos de História</span>
+            </div>
+            <div class="stat-card reveal">
+              <i class="fas fa-cut"></i>
+              <span class="stat-number">12</span>
+              <span class="stat-label">Profissionais</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profissionais -->
+      <section id="profissionais" class="container reveal">
+        <span class="line"></span>
+        <h2 class="section-title">Nossos Profissionais</h2>
+        <div class="team-grid">
+          <div class="team-member reveal">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1664536392896-cd1743f9c02c?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="John Doe"
+            />
+            <h3>John Doe</h3>
+            <h5>Barbeiro Principal</h5>
+            <p>
+              Barbeiro com mais de 10 anos de experiência, profissional
+              especialista em todos os tipos de cortes e serviços.
+            </p>
+          </div>
+
+          <div class="team-member reveal">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1664536392896-cd1743f9c02c?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Jane Smith"
+            />
+            <h3>Jane Smith</h3>
+            <h5>Estilista de Cabelo</h5>
+            <p>
+              Estilista de cabelo com formação em técnicas modernas e atenção
+              aos detalhes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato e Horários -->
+      <section id="contato" class="container reveal">
+        <span class="line"></span>
+        <h2 class="section-title">Contato & Horários</h2>
+        <p class="contact-text">
+          Entre em contato ou preencha o formulário para agendar seu atendimento
+        </p>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Nosso Endereço</h3>
+            <p>Endereço, Nº - Bairro</p>
+            <p>Cidade - UF</p>
+            <p>WhatsApp: (XX) XXXXX-XXXX</p>
+          </div>
+          <div class="business-hours">
+            <h3>Horário de Funcionamento</h3>
+            <ul>
+              <li><span>Segunda - Sexta:</span> <span>09:00 - 19:00</span></li>
+              <li><span>Sábado:</span> <span>08:00 - 17:00</span></li>
+              <li><span>Domingo:</span> <span>Fechado</span></li>
+            </ul>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.tiktok.com/pt-BR/" target="_blank" aria-label="TikTok"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2026 Barberia Nome da Barbearia - Todos os direitos reservados.
+        </p>
+        <small>Developed by <a href="https://ewefiamoncini.github.io/Portfolio/" target="_blank" rel="noopener noreferrer">Ewerton Fiamoncini</a></small>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/#"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>
